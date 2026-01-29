@@ -1,0 +1,20 @@
+{
+  "name": "basichttpserver",
+  "version": "1.0.0",
+  "description": "first npm project",
+  "main": "basicHttpServer.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start" : "node basicHttpServer.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harvard-DCE-CSCIE3/week1-basic-http-server.git"
+  },
+  "author": "Larry Bouthillier",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Harvard-DCE-CSCIE3/week1-basic-http-server/issues"
+  },
+  "homepage": "https://github.com/Harvard-DCE-CSCIE3/week1-basic-http-server#readme"
+}
